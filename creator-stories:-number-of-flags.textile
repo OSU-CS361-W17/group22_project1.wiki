@@ -1,0 +1,33 @@
+Conversation:
+
+As a creator, I want to give players flags so that they know how many ships were hit.
+
+* Tell the player which kind of ships was hit. 
+* The flags will increase if the player hit in a new enemy ships.
+* Flags can separate into different functional which can stand for several sizes of ships.
+
+Confirmation:
+
+* Get the hit information from the server(calculate the numbers of flags for each players, and distinguish the miss spot from the hit information)
+* Make sure the flags are display to the correct player in the game.
+* designed different flags for different ships.
+
+INVEST:
+
+Independent:
+It is independent, the flags designing do not need any other information to support it. the numbers of the flags can be calculated after the functional create.
+
+Negotiable:
+Whether displaying the flags or not, it will not affect the use to play the game, or the result of the game. Displaying the flags will only help the player understand which step they are currently at. It is easier for the players to compare the situation between enemy and themselves.
+
+Valuable:
+Players can have a better experience while playing the game. They also can find out the species of the ships, so that they will know the next of the hit spot.
+
+Estimable:
+It is simple for the five flags. For the second part, it is measurable to calculate the beaten ships for each sides. All of the tasks can be done in one week.
+
+Small:
+Two mini tasks, not too big for the group or few days for one person.
+
+Testable:
+Simulate the result from the server. We can test about the different kind of ships at first. Or we can test the numbers of the beaten ships first so that they can find out are the flags display for the correct player or the right numbers for the ships they had hit.
