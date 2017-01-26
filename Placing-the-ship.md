@@ -1,5 +1,7 @@
 As a user, I want to place the ships according to me so that I can start the game.
+ 
 Conversation:
+
 * The ships will always be on a random position on the map by default.
 *  I will be able to move the ships according to me before I hit the play button. (Optional)
 * Moving the ships will help me to create a strategy to defend my ships.
