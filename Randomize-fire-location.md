@@ -2,7 +2,7 @@ As the user, I want to be able to fire at a random spot so I don't have to choos
 
 Conversation:
 * This is a guessing game, and we should be able to fire at a random location in case we're skeptical of our instinct.
-* Although it's more logical to select the locations intuitively in the later stages of the game, it is still a convenience for some users to fire at a random spot.
+* Although it's more logical to select the locations intuitively in the later stages of the game, it is still a convenience for some users to be able to fire at a random spot.
 
 Confirmation:
 * There needs to be a 'random fire' option visible to the user when it's their turn to fire.
