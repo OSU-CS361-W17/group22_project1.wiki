@@ -12,8 +12,10 @@ Conversation
 
 Confirmation
 
-- The board resets when you hit “new game”
+- The board is cleared when a new page is loaded
 
 - The board allows you to place ships again
 
-- All shown values are back to zero
+- The model request (.../battleship/model) presents a json file that is the same as the one given in the readme
+
+- All shown values are back to zero (console logs) 
