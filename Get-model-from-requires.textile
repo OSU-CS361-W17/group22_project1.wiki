@@ -1,14 +1,14 @@
 Conversation:
 
-As a creator, I want to give players flags so that they know how many ships were hit.
+As a creator, I want to give players different battleships .
 
-* Tell the player which kind of ships was hit. 
-* The flags will increase if the player hit in a new enemy ships.
-* Flags can separate into different functional which can stand for several sizes of ships.
+* get information from player which kind of ships. 
+* take Json file then turn it into the battleship
+* After conversion people can use the information from view to model
 
 Confirmation:
 
-* Get the hit information from the server(calculate the numbers of flags for each players, and distinguish the miss spot from the hit information)
+* Get the battleships information from the server()
 * Make sure the flags are display to the correct player in the game.
 * designed different flags for different ships.
 
