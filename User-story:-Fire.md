@@ -6,11 +6,10 @@ Conversation:
 
 - It must allow the player to choose where they want to fire.
 
-- After the fire button is pressed the user must be able to see if they hit the target or not, in the case of battle ship, have colors on the game board that represent a hit or a miss. 
+- After the fire button is pressed the user must be able to see if they hit the target or not, in the case of battle ship, will be displayed with words. 
 
 - The user should not be able to fire again until the computer has a turn. (optional) 
 
-- The user should not be able to hit the same place again (this may be a luxury choice) 
 
 Confirmation: 
 
@@ -18,7 +17,7 @@ Confirmation:
 
 - Check that information was sent to the server (both the player hit information, and the Json computers information) 
 
-- Check to see if the tile changed (this can be a physical check) and ensure that a hit is a hit and miss is a miss
+- Ensure that a hit is a hit with word display and miss is a miss with word display
 
 INVEST:
  
