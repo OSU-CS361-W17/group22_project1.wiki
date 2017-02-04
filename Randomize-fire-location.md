@@ -5,6 +5,6 @@ Conversation:
 * Although it's more logical to select the locations intuitively in the later stages of the game, it is still a convenience for some users to be able to fire at a random spot.
 
 Confirmation:
-* There needs to be a 'random fire' option visible to the user when it's their turn to fire.
+* There needs to be a 'random fire' option visible to the user.
 * Check to see that a random location has been fired at, once we select the option.
 * The game can be replayed multiple times to test if the option stays consistent with the game.
