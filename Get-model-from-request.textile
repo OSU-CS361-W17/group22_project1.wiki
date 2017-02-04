@@ -1,33 +1,34 @@
 Conversation:
 
-As a creator, I want to give players different battleships .
+As a creator, I want to want to pass my information arround.
 
 * get information from player which kind of ships. 
-* take Json file then turn it into the battleship
-* After conversion people can use the information from view to model
+* get location that they want to place and hit.
+* take Json file then turn it into Java.
+* After conversion creator can use the information from view to model
 
 Confirmation:
 
 * Get the battleships information from the server()
-* Make sure the flags are display to the correct player in the game.
-* designed different flags for different ships.
+* Make sure their are passing correctly.
+* make a test for it.
 
 INVEST:
 
 Independent:
-It is independent, the flags designing do not need any other information to support it. the numbers of the flags can be calculated after the functional create.
+It is independent, information is directly get from user "view". Information is string which can be convert into Java by using a funciton.
 
 Negotiable:
-Whether displaying the flags or not, it will not affect the use to play the game, or the result of the game. Displaying the flags will only help the player understand which step they are currently at. It is easier for the players to compare the situation between enemy and themselves.
+Every step of this part will not be show up to the user, it is necessary for the game but not negotiable.
 
 Valuable:
-Players can have a better experience while playing the game. They also can find out the species of the ships, so that they will know the next of the hit spot.
+It is really important for the game. Because it is a background running, after that every step will depend on the information convert from the JSON. Every information will be use in the game including the position of the ships expect the grids.
 
 Estimable:
-It is simple for the five flags. For the second part, it is measurable to calculate the beaten ships for each sides. All of the tasks can be done in one week.
+It is a job can be done by working on it about a week. It will not be too big and too complicated. Converting and testing the getModelFromReq() is estimable.
 
 Small:
-Two mini tasks, not too big for the group or few days for one person.
+It can be finish by the creator in week.
 
 Testable:
-Simulate the result from the server. We can test about the different kind of ships at first. Or we can test the numbers of the beaten ships first so that they can find out are the flags display for the correct player or the right numbers for the ships they had hit.
+Simulate the result from the server. We can test about the different kind of ships at first. And then we can test the location of the boats.
